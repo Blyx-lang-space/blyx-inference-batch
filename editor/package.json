@@ -2,7 +2,7 @@
   "name": "blyx-inference-batch",
   "displayName": "Inference Batch for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.",
   "license": "MIT",
   "engines": {

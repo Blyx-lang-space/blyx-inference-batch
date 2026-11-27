@@ -1,10 +1,12 @@
 # Inference Batch
 
-![Package logo](https://github.com/Rahulchaube1/blyx-inference-batch/raw/v0.1.1/editor/icon.png)
+![Indian paradise flycatcher male](https://github.com/Rahulchaube1/blyx-inference-batch/raw/v0.1.2/editor/icon.png)
 
 Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.
 
-Machine learning and evaluation · framework · 0.1.1
+Machine learning and evaluation · framework · 0.1.2
+
+Framework bird: Indian paradise flycatcher male.
 
 ## Drive the workflow
 
@@ -38,11 +40,11 @@ Run `blyxc native-run main.blyx` to reproduce `expected.txt`. Run `blyxc native-
 ## Try the published project
 
 ```sh
-nest demo inference_batch@0.1.1
+nest demo inference_batch@0.1.2
 blyxc native-run inference_batch-demo/main.blyx
 ```
 
-Install with `nest add inference_batch@0.1.1` and import `vendor::inference_batch::inference_batch`.
+Install with `nest add inference_batch@0.1.2` and import `vendor::inference_batch::inference_batch`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
 
