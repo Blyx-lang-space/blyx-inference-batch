@@ -1,0 +1,28 @@
+{
+  "name": "blyx-inference-batch",
+  "displayName": "Inference Batch for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/inference_batch.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-inference-batch.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

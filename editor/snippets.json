@@ -1,0 +1,27 @@
+{
+  "inference_batch_start": {
+    "prefix": "inference_batch_start",
+    "body": "inference_batch_start()",
+    "description": "Inference Batch \u00b7 Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch."
+  },
+  "inference_batch_step": {
+    "prefix": "inference_batch_step",
+    "body": "inference_batch_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Inference Batch \u00b7 Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch."
+  },
+  "inference_batch_command": {
+    "prefix": "inference_batch_command",
+    "body": "inference_batch_command(${1:snapshot})",
+    "description": "Inference Batch \u00b7 Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch."
+  },
+  "inference_batch_replay": {
+    "prefix": "inference_batch_replay",
+    "body": "inference_batch_replay(${1:events}, ${2:values})",
+    "description": "Inference Batch \u00b7 Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch."
+  },
+  "Import inference_batch": {
+    "prefix": "use_inference_batch",
+    "body": "use vendor::inference_batch::inference_batch;",
+    "description": "Import the installed Inference Batch module"
+  }
+}
